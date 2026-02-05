@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="SDC440_2._3.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:SDC440_2._3"
+    Title="SDC440_2._3">
+
+    <ShellContent Title="Home">
+        <ShellContent.ContentTemplate>
+            <DataTemplate>
+                <NavigationPage>
+                    <x:Arguments>
+                        <local:MainPage />
+                    </x:Arguments>
+                </NavigationPage>
+            </DataTemplate>
+        </ShellContent.ContentTemplate>
+    </ShellContent>
+
+</Shell>

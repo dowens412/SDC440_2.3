@@ -1,0 +1,8 @@
+<api type="release" assembly-name="SDC440_2.3" mvid="cc28ff57fc214fe1b3fc08c686824e02">
+  <module assembly-name="SDC440_2.3" mvid="cc28ff57fc214fe1b3fc08c686824e02" mvid-bytes="V/8ozCH84U+z/AjGhoJOAg==">
+    <types-scratch>
+      <entry key="crc6423bf487d69ab7179/MainActivity" java-name="crc6423bf487d69ab7179/MainActivity" managed-type-name="SDC440_2._3.MainActivity" token="33554445" />
+      <entry key="crc6423bf487d69ab7179/MainApplication" java-name="crc6423bf487d69ab7179/MainApplication" managed-type-name="SDC440_2._3.MainApplication" token="33554446" />
+    </types-scratch>
+  </module>
+</api>
